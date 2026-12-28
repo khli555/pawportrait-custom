@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PawPortrait Custom — Your pet photo, made to keep</title>
+<meta name="description" content="Turn your favorite pet photo into a custom keychain, fridge magnet, or digital pet portrait. Preview first, then decide. Prices in USD.">
+<style>
+:root{--ink:#34261d;--muted:#77665a;--paper:#f7f1e8;--card:#fffaf2;--accent:#a6532f;--line:#e2d5c4}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper)}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-family:Arial,sans-serif}
+.brand{font-weight:700;letter-spacing:.02em}.brand small{display:block;color:var(--muted);font-weight:400;margin-top:3px}
+.button{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:14px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;border:0;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding:34px 0 64px}
+h1{font-size:clamp(44px,7vw,82px);line-height:.98;margin:0 0 22px;font-weight:500}
+.lede{font-size:21px;line-height:1.55;color:var(--muted);max-width:560px}
+.hero img{width:100%;max-height:680px;object-fit:cover;border-radius:28px;box-shadow:0 24px 60px rgba(80,50,30,.18)}
+.note{font-family:Arial,sans-serif;color:var(--muted);font-size:14px;margin-top:14px}
+section{padding:54px 0;border-top:1px solid var(--line)}h2{font-size:clamp(32px,5vw,52px);font-weight:500;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card h3{margin:0 0 8px;font-size:24px}.price{font-family:Arial,sans-serif;font-size:30px;font-weight:700;color:var(--accent)}
+.card p,.steps p,.faq p{color:var(--muted);line-height:1.6;font-family:Arial,sans-serif}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step b{font-family:Arial,sans-serif;color:var(--accent)}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:18px}.photos img{width:100%;height:520px;object-fit:cover;border-radius:24px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+label{font-family:Arial,sans-serif;font-size:14px;color:var(--muted)}input,select,textarea{width:100%;margin-top:7px;padding:13px;border:1px solid var(--line);border-radius:12px;background:white;font:16px Arial,sans-serif;color:var(--ink)}
+.full{grid-column:1/-1}footer{padding:34px 0 54px;color:var(--muted);font-family:Arial,sans-serif;line-height:1.6}
+@media(max-width:760px){.hero,.grid,.steps,.photos,form{grid-template-columns:1fr}.hero{padding-top:12px}.photos img{height:auto}header{align-items:flex-start;gap:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">PawPortrait Custom<small>Pet photo keepsakes, made from your photo</small></div><a class="button" href="#order">Start with a photo</a></header>
+<main>
+<div class="hero">
+<div>
+<h1>Your pet photo, made to keep.</h1>
+<p class="lede">Send a favorite photo of your cat or dog. We make a preview first. You approve it before any PayPal payment.</p>
+<a class="button" href="#order">Send my pet photo</a>
+<p class="note">Demo preview shown. Your keepsake is made from your own pet photo.</p>
+</div>
+<img src="assets/demo.jpg" alt="Demo preview showing a real orange cat photo turned into a custom keychain">
+</div>
+
+<section>
+<h2>Choose your keepsake</h2>
+<div class="grid">
+<article class="card"><h3>Custom keychain</h3><div class="price">$19.99</div><p>Your pet photo on a keepsake you can carry every day.</p></article>
+<article class="card"><h3>Fridge magnet</h3><div class="price">$19.99</div><p>A small daily hello from your favorite face, right in the kitchen.</p></article>
+<article class="card"><h3>Digital pet portrait</h3><div class="price">$14.99</div><p>A finished digital portrait made from your photo, delivered after approval and payment.</p></article>
+<article class="card"><h3>Keychain + magnet</h3><div class="price">$29.99</div><p>One photo, two keepsakes. A sweet gift set for pet lovers.</p></article>
+<article class="card"><h3>Physical + digital set</h3><div class="price">$39.99</div><p>A physical keepsake plus the digital portrait file.</p></article>
+<article class="card"><h3>Preview first</h3><div class="price">No payment yet</div><p>See the preview, ask for one small fix, then decide. Shipping and total are confirmed before payment.</p></article>
+</div>
+</section>
+
+<section>
+<h2>How it works</h2>
+<div class="steps">
+<div class="step"><b>1. Send a clear photo</b><p>Natural light works best. A close, sharp photo of your pet's face gives the cleanest result.</p></div>
+<div class="step"><b>2. Approve the preview</b><p>We send a preview before production. Nothing is made or charged until you approve it.</p></div>
+<div class="step"><b>3. Pay with PayPal</b><p>After approval, we confirm the final total including shipping, then send PayPal payment details.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Made for everyday moments</h2>
+<div class="photos">
+<img src="assets/fridge.jpg" alt="Demo preview of a custom pet fridge magnet in a home kitchen">
+<img src="assets/gift.jpg" alt="Demo preview of a custom pet keepsake as a personal gift">
+</div>
+<p class="note">Images are demo previews using stock pet photos, not customer orders.</p>
+</section>
+
+<section id="order">
+<h2>Start your preview</h2>
+<form id="inquiry">
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Your email<input name="email" type="email" autocomplete="email" required></label>
+<label>Country<input name="country" autocomplete="country-name" required></label>
+<label>I want<select name="product"><option>Custom keychain — $19.99</option><option>Fridge magnet — $19.99</option><option>Digital pet portrait — $14.99</option><option>Keychain + magnet — $29.99</option><option>Physical + digital set — $39.99</option></select></label>
+<label class="full">Anything we should know?<textarea name="notes" rows="4" placeholder="Pet name, gift message, deadline, or questions"></textarea></label>
+<div class="full"><button class="button" type="submit">Email my photo for a preview</button>
+<p class="note">This opens your email app. Please attach your pet photo before sending. We reply with a preview and the final total before payment.</p></div>
+</form>
+</section>
+
+<section class="faq">
+<h2>Good to know</h2>
+<p><strong>Shipping:</strong> Physical items are made to order. Production time, delivery estimate, and shipping cost are confirmed with your preview before payment. No surprise total after you pay.</p>
+<p><strong>Changes:</strong> One small preview fix is included. Because each piece is custom, change-of-mind returns are not accepted after approval and production.</p>
+<p><strong>Damage or mistakes:</strong> If your item arrives damaged or clearly different from the approved preview, send a photo and we will remake or refund according to the issue.</p>
+<p><strong>Your photo:</strong> Your pet photo is used only to make your preview and order. Ask us to delete it after delivery and we will.</p>
+</section>
+</main>
+<footer>PawPortrait Custom<br>Questions: <a href="mailto:kanghao-kh@muse.ai">kanghao-kh@muse.ai</a></footer>
+</div>
+<script>
+document.getElementById('inquiry').addEventListener('submit', function(e){
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const subject = 'PawPortrait preview request — ' + f.get('product');
+  const body = [
+    'Hi PawPortrait Custom,',
+    '',
+    'I would like a preview for: ' + f.get('product'),
+    'Name: ' + f.get('name'),
+    'Email: ' + f.get('email'),
+    'Country: ' + f.get('country'),
+    'Notes: ' + (f.get('notes') || ''),
+    '',
+    'I have attached my pet photo to this email.',
+    'Please send the preview and final total before payment.'
+  ].join('\n');
+  location.href = 'mailto:kanghao-kh@muse.ai?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
